@@ -38,12 +38,60 @@ O nome leva ao estudo de caso no portfólio (problema, solução e telas). A úl
 
 ## Stack
 
-- **Back-end:** Node.js, TypeScript, NestJS, Fastify, Express, Go (gRPC), C# / .NET, REST, WebSockets, OAuth 2.0, JWT, Zod
-- **Front-end:** React, Next.js (App Router, SSR), TanStack Start/Router/Query, Tailwind CSS, shadcn/ui, Zustand
-- **Dados:** PostgreSQL (RLS, migrations), pgvector, Prisma, Redis, BullMQ, Supabase, MongoDB
-- **Infra:** Docker, Docker Compose, Traefik, Cloudflare, VPS Linux, TrueNAS (self-hosted), GitHub Actions, Prometheus
-- **Qualidade:** Jest, Vitest, Testing Library, Playwright (E2E), Supertest
-- **Integrações:** NF-e/NFC-e/NFS-e, Focus NFe, ACBrLib, API do Itaú (mTLS), Cora, Asaas, BrasilAPI, APIs do YouTube, Facebook, Twitch e Kick
+**Back-end**
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,ts,nestjs,express,go,cs,dotnet&perline=12" alt="nodejs, ts, nestjs, express, go, cs, dotnet" /><br/>
+<img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" alt="Fastify" /> <img src="https://img.shields.io/badge/gRPC-244c5a?style=flat-square" alt="gRPC" /> <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" /> <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" /> <img src="https://img.shields.io/badge/OAuth%202.0-4f8cff?style=flat-square" alt="OAuth 2.0" /> <img src="https://img.shields.io/badge/mTLS-4f8cff?style=flat-square" alt="mTLS" /> <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=white" alt="Swagger" />
+</p>
+
+<sub>Node.js, TypeScript, NestJS, Fastify, Express, Go (gRPC, Protobuf, sqlc), C# / .NET (ASP.NET Core), REST, WebSockets, OAuth 2.0, mTLS, JWT, Zod</sub>
+
+**IA aplicada**
+
+<p>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" /> <img src="https://img.shields.io/badge/RAG-4f8cff?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square" alt="pgvector" /> <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="Whisper" /> <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+</p>
+
+<sub>RAG com pgvector (HNSW) e busca híbrida, tool calling, servidores MCP, guardrails, LLM local com Ollama (Qwen3), Gemini, Whisper</sub>
+
+**Dados**
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,prisma,redis,supabase,mongodb&perline=12" alt="postgres, prisma, redis, supabase, mongodb" /><br/>
+<img src="https://img.shields.io/badge/BullMQ-DC382D?style=flat-square" alt="BullMQ" /> <img src="https://img.shields.io/badge/PgBouncer-336791?style=flat-square" alt="PgBouncer" /> <img src="https://img.shields.io/badge/Row--Level%20Security-336791?style=flat-square" alt="Row-Level Security" />
+</p>
+
+<sub>PostgreSQL (RLS, migrations, PgBouncer), pgvector, Prisma, Redis, BullMQ, Supabase, MongoDB</sub>
+
+**Infra e DevOps**
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,linux,debian,nginx,cloudflare,githubactions,prometheus&perline=12" alt="docker, linux, debian, nginx, cloudflare, githubactions, prometheus" /><br/>
+<img src="https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white" alt="Traefik" /> <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" /> <img src="https://img.shields.io/badge/TrueNAS-0095D5?style=flat-square" alt="TrueNAS" />
+</p>
+
+<sub>Docker, Docker Compose, Traefik, Nginx, Cloudflare (SSL Full Strict), VPS Linux, TrueNAS, GitHub Actions, Prometheus, cAdvisor</sub>
+
+**Front-end**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,flutter&perline=12" alt="react, nextjs, tailwind, vite, flutter" /><br/>
+<img src="https://img.shields.io/badge/TanStack-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack" /> <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square" alt="shadcn/ui" />
+</p>
+
+<sub>React, Next.js (App Router, SSR), TanStack Start/Router/Query, Tailwind CSS, shadcn/ui, Zustand, Flutter</sub>
+
+**Qualidade**
+
+<p>
+<img src="https://skillicons.dev/icons?i=jest,vitest&perline=12" alt="jest, vitest" /><br/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright" /> <img src="https://img.shields.io/badge/Testing%20Library-E33332?style=flat-square" alt="Testing Library" /> <img src="https://img.shields.io/badge/xUnit-512BD4?style=flat-square" alt="xUnit" />
+</p>
+
+<sub>Jest, Vitest, Testing Library, Playwright (E2E), Supertest, xUnit</sub>
+
+**Integrações:** NF-e/NFC-e/NFS-e, Focus NFe, ACBrLib, API do Itaú (mTLS), Cora, Asaas, BrasilAPI, APIs do YouTube, Facebook, Twitch e Kick
 
 ---
 
