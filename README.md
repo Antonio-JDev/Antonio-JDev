@@ -1,67 +1,57 @@
-<div align="center">
-  <a href="https://github.com/Antonio-JDev">
-    <img src="https://raw.githubusercontent.com/Antonio-JDev/Antonio-JDev/main/images/banner-antonio-jdev.png" alt="Banner de Perfil" />
-  </a>
-</div>
+# Antonio Junior dos Santos
 
-<div align="center">
-  <h1>Olá! Eu sou o Antônio, um Desenvolvedor Web.</h1>
-  <p>🚀 Desenvolvendo soluções criativas e eficientes com foco em performance e experiência do usuário.</p>
-  <p>🚀 confira meu portfolio em : [https://antonio-junior.vercel.app]</p>
-</div>
+**Desenvolvedor Full-Stack · Node.js · TypeScript · Go · IA aplicada (RAG, Tool Calling, MCP)**  
+Itajaí, SC · Aberto a oportunidades (remoto, híbrido ou presencial)
+
+Construo e mantenho sistemas que **rodam em produção e são usados todos os dias**: ERP corporativo, SaaS multi-tenant, marketplace e plataforma de transmissão ao vivo. Trabalho de ponta a ponta, da modelagem do banco ao deploy e ao suporte ao usuário final.
+
+Meu foco atual é levar LLMs para dentro de sistemas reais **com segurança**: RAG sobre dados da empresa, tool calling que respeita as permissões do usuário e servidores MCP para observabilidade e depuração.
 
 ---
 
-### 💻 Minhas Habilidades
+## Em produção
 
-<div align="center">
-  <img align="center" alt="JS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" />
-  <img align="center" alt="React" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" />
-  <img align="center" alt="HTML" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" />
-  <img align="center" alt="CSS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" />
-  <img align="center" alt="TailwindCSS" height="40" width="40" src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" />
-  <img align="center" alt="Docker" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" />
-  <img align="center" alt="Nginx" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" />
-  <img align="center" alt="PostgreSQL" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" />
-  <img align="center" alt="Express" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" />
-  <img align="center" alt="Vite" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" />
-  <img align="center" alt="SEO" height="40" width="40" src="https://img.shields.io/badge/SEO-E32F23?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  <img align="center" alt="AI" height="40" width="40" src="https://img.shields.io/badge/AI-0A84D0?style=for-the-badge&logo=openai&logoColor=white" />
-</div>
+| Sistema | O que é | Destaques técnicos |
+|---|---|---|
+| **S3E System PRO** | ERP de uma empresa de engenharia elétrica, em uso diário desde 2025 | Orçamentos, obras/OS, estoque, compras, financeiro (fluxo de caixa, DRE) e RH · NF-e/NFS-e com XML, SOAP e assinatura digital · assistente de IA com 15+ ferramentas · **~40% menos tempo para gerar orçamentos** |
+| **[Grappy](https://grappy.com.br)** | SaaS de ERP + e-commerce multi-tenant e multi-filial | NestJS · PostgreSQL com Row-Level Security · filas com BullMQ/Redis · tempo real com Socket.io · NF-e/NFC-e · assinaturas via Asaas · **800+ arquivos de teste no CI** |
+| **[TheLive](https://thelive.com.br)** | Transmissão ao vivo para várias plataformas ao mesmo tempo | Back-end em **Go + gRPC** · BFF em TanStack Start · ingestão RTMP/WHIP (MediaMTX) · FFmpeg retransmitindo para YouTube, Facebook, Twitch e Kick · OAuth 2.0 |
+| **[GEMLink](https://gemlink.com.br)** | Marketplace de gemas e metais preciosos | Fastify · chat via WebSocket · validação documental e prova de vida · rate limiting e Zod · Cloudflare (SSL Full Strict) |
+
+> O código desses sistemas pertence aos clientes e é privado. Arquitetura, decisões técnicas e telas estão no [portfólio](https://antonio-junior.vercel.app).
 
 ---
 
-### 📊 Estatísticas do GitHub
+## IA aplicada em produção
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Antonio-JDev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Antonio-JDev&layout=compact&langs_count=6&theme=tokyonight" />
-</div>
-
----
-
-### 🐍 Animação da Cobrinha
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Antonio-JDev/Antonio-JDev/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Antonio-JDev/Antonio-JDev/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Antonio-JDev/Antonio-JDev/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
+- **Assistente no ERP com tool calling** sobre dados internos (financeiro, estoque, OS, compras, agenda e WhatsApp), com LLM local via Ollama (Qwen3) e Gemini como fallback.
+- **RAG com PostgreSQL + pgvector**: embeddings de 768 dimensões, índice **HNSW** por similaridade de cosseno e **busca híbrida** com full-text em português.
+- **Atendente no WhatsApp** com transcrição de áudio (Whisper self-hosted) e guardrails de entrada e saída contra vazamento de dados internos.
+- **Servidores MCP** para leitura de logs e depuração assistida por IA, e um agente que reinicia e escala containers.
 
 ---
 
-### 📫 Conecte-se Comigo!
+## Stack
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/antonio-jdev" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.instagram.com/oantoniojrs/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="mailto:santosjuninho510@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</div>
+- **Back-end:** Node.js, TypeScript, NestJS, Fastify, Express, Go (gRPC), REST, WebSockets, OAuth 2.0, JWT, Zod
+- **Front-end:** React, Next.js (App Router, SSR), TanStack Start/Router/Query, Tailwind CSS, shadcn/ui, Zustand
+- **Dados:** PostgreSQL (RLS, migrations), pgvector, Prisma, Redis, BullMQ, Supabase, MongoDB
+- **Infra:** Docker, Docker Compose, Traefik, Cloudflare, VPS Linux, TrueNAS (self-hosted), GitHub Actions, Sentry, Prometheus
+- **Qualidade:** Jest, Vitest, Testing Library, Playwright (E2E), Supertest
+- **Integrações:** NF-e/NFC-e/NFS-e, Focus NFe, Asaas, BrasilAPI, APIs do YouTube, Facebook, Twitch e Kick
 
 ---
 
-<div align="center">
-  <p>By Antonio Santos</p>
-</div>
+## Como eu trabalho
+
+- **Do requisito ao suporte.** Levanto os requisitos com quem vai usar, entrego e atendo o usuário quando algo quebra.
+- **Testes antes do deploy.** 200+ arquivos de teste no ERP, 800+ no Grappy, E2E com Playwright e CI no GitHub Actions.
+- **IA como ferramenta de engenharia.** Uso Claude Code e Cursor no dia a dia. Eu defino a arquitetura e reviso, testo e valido cada mudança antes de ela ir para produção.
+
+---
+
+## Contato
+
+[Portfólio](https://antonio-junior.vercel.app) · [LinkedIn](https://www.linkedin.com/in/antonio-jdev) · [antoniojrtech@gmail.com](mailto:antoniojrtech@gmail.com)
+
+Tecnólogo em Análise e Desenvolvimento de Sistemas, Univali (conclusão prevista em 2027)
